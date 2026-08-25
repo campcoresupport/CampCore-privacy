@@ -18,7 +18,7 @@ E-Mail: CampCore.Support@gmail.com
 Diese Datenschutzerklärung gilt für die Nutzung der App CampCore auf mobilen Endgeräten.
 
 Altersstruktur & Zielgruppe:
-Die App is grundsätzlich für alle Altersgruppen freigegeben. Realistischerweise sind die aktiven Nutzer der App (wie Leiter, Vorstände, Betreuer und ältere Teilnehmer) jedoch 16 Jahre oder älter. Falls Personen unter 16 Jahren personenbezogene Daten in der App eingeben, sollte dies im Einvernehmen mit den Erziehungsberechtigten geschehen.
+Die App ist grundsätzlich für alle Altersgruppen freigegeben. Realistischerweise sind die aktiven Nutzer der App (wie Leiter, Vorstände, Betreuer und ältere Teilnehmer) jedoch 16 Jahre oder älter. Falls Personen unter 16 Jahren personenbezogene Daten in der App eingeben, sollte dies im Einvernehmen mit den Erziehungsberechtigten geschehen.
 
 3. Kategorien verarbeiteter personenbezogener Daten, Zwecke und Rechtsgrundlagen
 Wir verarbeiten personenbezogene Daten unserer Nutzer nur, soweit dies zur Bereitstellung einer funktionsfähigen App sowie zur Erfüllung unserer vertraglichen und organisatorischen Aufgaben erforderlich ist.
@@ -40,7 +40,7 @@ Rolle (z. B. admin, leiter, is_lagerleitung, is_vorstand): Zur Festlegung von In
 Benachrichtigungseinstellungen & App-Zustand: Speicherung von Einstellungen wie seen_tutorials, tutorials_role oder last_seen_info zur personalisierten App-Führung.
 Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung) bzw. Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer fehlerfreien und optimierten App-Bedienung).
 
-C. Gesundheitsbezogene Daten (Krankmeldungen - Besonders schützenswert nach Art. 9 DSGVO)
+C. ⚠️ Gesundheitsbezogene Daten (Krankmeldungen - Besonders schützenswert nach Art. 9 DSGVO)
 In der App können Krankmeldungen (SickReport) erfasst werden, um den Betreuungs- und Pflegeablauf während eines Ferienlagers zu koordinieren. Da es sich hierbei um sensible Gesundheitsdaten handelt, gelten verschärfte Schutzmaßnahmen:
 
 Verarbeitete Daten: Vorname der kranken Person (es werden bewusst keine Nachnamen für Krankmeldungen erfasst), Symptombeschreibung, zuständige Betreuungsperson, voraussichtliche Genesung sowie der Status (krank/genesen) (base44/entities/SickReport.jsonc).
@@ -90,7 +90,6 @@ Web Notification API
 
 Funktion: Lokale Steuerung von Push-Meldungen im Betriebssystem des Endgeräts (src/hooks/usePushNotifications.js).
 Daten: Erfolgt rein lokal auf dem Gerät. Keine Übermittlung an externe Server.
-
 6. Speicherdauer und Löschfristen
 Wir halten uns an die Grundsätze der Datenvermeidung und Datensparsamkeit. Ihre Daten werden nur so lange gespeichert, wie es für die Erfüllung der genannten Zwecke erforderlich ist:
 
@@ -98,37 +97,31 @@ Kontodaten: Werden dauerhaft gespeichert, bis Sie Ihr Benutzerkonto aktiv lösch
 Campbezogene, nicht-anonymisierte Daten (z. B. Todos, Abwesenheiten, Chats, hochgeladene Dateien/Fotos, In-App-Notifications): Werden automatisch 14 Tage nach dem offiziellen Ende des jeweiligen Lagers vollständig und unwiderruflich gelöscht.
 Gesundheitsbezogene Krankmeldungen (SickReport): Werden rein mit Vornamen auf Basis einer Einwilligung erfasst und schnellstmöglich, spätestens jedoch direkt zum Ende des Lagers, gelöscht. Bei einem Widerruf der Einwilligung erfolgt die Löschung unverzüglich.
 Lokale Cache-Daten auf Ihrem Gerät: Verbleiben im lokalen Speicher (localStorage), bis Sie den App-Cache über Ihre Geräteeinstellungen leeren oder die App deinstallieren.
-
 7. Besondere Anforderungen von Google Play und Apple App Store
-<div id="kontoloeschung"></div>
-
-## 7a. Anleitung zur Kontolöschung und Datenlöschungsanfragen (Data Deletion Request)
-
-Gemäß den Richtlinien von Google Play und dem Apple App Store bieten wir Ihnen einen einfachen Weg, die Löschung Ihres Kontos und aller damit verbundenen personenbezogenen Daten zu veranlassen.
-
-### 1. Wie kann ich die Löschung anfordern?
-Sie haben zwei Möglichkeiten, Ihr Konto und Ihre Daten löschen zu lassen:
-* **Option A (In-App):** Öffnen Sie die **CampCore-App**, navigieren Sie zu Ihren Profileinstellungen und wählen Sie den Button **„Konto löschen“**. Die Löschung wird sofort verarbeitet.
-* **Option B (Über das Web - ohne App-Zugriff):** Falls Sie die App bereits deinstalliert haben oder keinen Zugriff mehr darauf besitzen, können Sie die Löschung formlos per E-Mail anfordern. Senden Sie dazu eine E-Mail mit dem Betreff **„Konto löschen – CampCore“** und der Angabe Ihrer registrierten E-Mail-Adresse an:
-  📧 **CampCore.Support@gmail.com**
-
-### 2. Welche Daten werden gelöscht?
-Sobald Sie die Löschung anfordern, werden folgende Daten **vollständig, unwiderruflich und innerhalb von maximal 14 Tagen** von den Base44-Servern gelöscht:
-* Ihre **Kontodaten** (Name, E-Mail-Adresse, gehashtes Passwort, Google-ID)
-* Ihre **Profileinstellungen** und In-App-Berechtigungen
-* Ihre **In-App-Benachrichtigungen** und Benachrichtigungs-Tokens
-* Alle von Ihnen erstellten **Krankmeldungen (SickReports)** (sofern diese nicht bereits gelöscht wurden)
-
-### 3. Welche Daten werden vorübergehend aufbewahrt?
-* **Lagerbezogene Gemeinschaftsdaten:** Beiträge im internen Chat, zugewiesene Aufgaben (Todos) oder von Ihnen hochgeladene Fotos/Dateien verbleiben im Sinne der Lagerorganisation maximal **14 Tage nach dem offiziellen Ende des jeweiligen Lagers** auf dem Server, um den Ablauf für die restliche Gruppe nicht zu stören. Danach werden sie ebenfalls automatisch und unwiderruflich gelöscht.
-* **Gesetzliche Aufbewahrungspflichten:** Es bestehen keine gesetzlichen oder steuerlichen Aufbewahrungspflichten für die App-Nutzungsdaten.
-Warum dieser Code? Das <div id="kontoloeschung"></div> 
 Diese Datenschutzerklärung erfüllt die Richtlinien der App-Stores für Veröffentlichungen:
 
 Gesundheitsdaten: Diese Datenschutzerklärung deklariert die Erfassung von gesundheitsbezogenen Daten (Krankmeldungen) transparent in einem separaten Abschnitt (Abschnitt 3.C) und beschreibt das strenge Einwilligungsverfahren, enge Löschfristen und die Datenminimierung (nur Vorname).
 Kontolöschung: Sie haben jederzeit das Recht und die Möglichkeit, die Löschung Ihres Kontos direkt in der App zu veranlassen (gemäß den Richtlinien von Apple und Google zur In-App-Kontolöschung).
 Zugriff auf Medien (Fotos/Dateien): Die App greift auf den Gerätespeicher zu, um Ihnen den Upload von Fotos und Dokumenten zu ermöglichen. Diese Daten werden ausschließlich für den von Ihnen gewählten Zweck (z. B. In-App-Galerie oder Dateifreigabe) verarbeitet.
-8. Ihre Betroffenenrechte (DSGVO)
+8. Anleitung zur Kontolöschung und Datenlöschungsanfragen (Data Deletion Request)
+Gemäß den Richtlinien von Google Play und dem Apple App Store bieten wir Ihnen einen einfachen Weg, die Löschung Ihres Kontos und aller damit verbundenen personenbezogenen Daten zu veranlassen.
+
+1. Wie kann ich die Löschung anfordern?
+Sie haben zwei Möglichkeiten, Ihr Konto und Ihre Daten löschen zu lassen:
+
+Option A (In-App): Öffnen Sie die CampCore-App, navigieren Sie zu Ihren Profileinstellungen und wählen Sie den Button „Konto löschen“. Die Löschung wird sofort verarbeitet.
+Option B (Über das Web - ohne App-Zugriff): Falls Sie die App bereits deinstalliert haben oder keinen Zugriff mehr darauf besitzen, können Sie die Löschung formlos per E-Mail anfordern. Senden Sie dazu eine E-Mail mit dem Betreff „Konto löschen – CampCore“ und der Angabe Ihrer registrierten E-Mail-Adresse an: 📧 CampCore.Support@gmail.com
+2. Welche Daten werden gelöscht?
+Sobald Sie die Löschung anfordern, werden folgende Daten vollständig, unwiderruflich und innerhalb von maximal 14 Tagen von den Base44-Servern gelöscht:
+
+Ihre Kontodaten (Name, E-Mail-Adresse, gehashtes Passwort, Google-ID)
+Ihre Profileinstellungen und In-App-Berechtigungen
+Ihre In-App-Benachrichtigungen und Benachrichtigungs-Tokens
+Alle von Ihnen erstellten Krankmeldungen (SickReports) (sofern diese nicht bereits gelöscht wurden)
+3. Welche Daten werden vorübergehend aufbewahrt?
+Lagerbezogene Gemeinschaftsdaten: Beiträge im internen Chat, zugewiesene Aufgaben (Todos) oder von Ihnen hochgeladene Fotos/Dateien verbleiben im Sinne der Lagerorganisation maximal 14 Tage nach dem offiziellen Ende des jeweiligen Lagers auf dem Server, um den Ablauf für die restliche Gruppe nicht zu stören. Danach werden sie ebenfalls automatisch und unwiderruflich gelöscht.
+Gesetzliche Aufbewahrungspflichten: Es bestehen keine gesetzlichen oder steuerlichen Aufbewahrungspflichten für die App-Nutzungsdaten.
+9. Ihre Betroffenenrechte (DSGVO)
 Als betroffene Person haben Sie nach der DSGVO folgende Rechte gegenüber dem Verantwortlichen:
 
 Recht auf Auskunft (Art. 15 DSGVO): Sie können Auskunft darüber verlangen, ob und welche personenbezogenen Daten wir von Ihnen verarbeiten.
