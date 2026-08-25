@@ -1,0 +1,1 @@
+# CampCore-privacy
