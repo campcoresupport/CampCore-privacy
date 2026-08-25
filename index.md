@@ -90,6 +90,7 @@ Web Notification API
 
 Funktion: Lokale Steuerung von Push-Meldungen im Betriebssystem des Endgeräts (src/hooks/usePushNotifications.js).
 Daten: Erfolgt rein lokal auf dem Gerät. Keine Übermittlung an externe Server.
+
 6. Speicherdauer und Löschfristen
 Wir halten uns an die Grundsätze der Datenvermeidung und Datensparsamkeit. Ihre Daten werden nur so lange gespeichert, wie es für die Erfüllung der genannten Zwecke erforderlich ist:
 
@@ -97,7 +98,31 @@ Kontodaten: Werden dauerhaft gespeichert, bis Sie Ihr Benutzerkonto aktiv lösch
 Campbezogene, nicht-anonymisierte Daten (z. B. Todos, Abwesenheiten, Chats, hochgeladene Dateien/Fotos, In-App-Notifications): Werden automatisch 14 Tage nach dem offiziellen Ende des jeweiligen Lagers vollständig und unwiderruflich gelöscht.
 Gesundheitsbezogene Krankmeldungen (SickReport): Werden rein mit Vornamen auf Basis einer Einwilligung erfasst und schnellstmöglich, spätestens jedoch direkt zum Ende des Lagers, gelöscht. Bei einem Widerruf der Einwilligung erfolgt die Löschung unverzüglich.
 Lokale Cache-Daten auf Ihrem Gerät: Verbleiben im lokalen Speicher (localStorage), bis Sie den App-Cache über Ihre Geräteeinstellungen leeren oder die App deinstallieren.
+
 7. Besondere Anforderungen von Google Play und Apple App Store
+<div id="kontoloeschung"></div>
+
+## 7a. Anleitung zur Kontolöschung und Datenlöschungsanfragen (Data Deletion Request)
+
+Gemäß den Richtlinien von Google Play und dem Apple App Store bieten wir Ihnen einen einfachen Weg, die Löschung Ihres Kontos und aller damit verbundenen personenbezogenen Daten zu veranlassen.
+
+### 1. Wie kann ich die Löschung anfordern?
+Sie haben zwei Möglichkeiten, Ihr Konto und Ihre Daten löschen zu lassen:
+* **Option A (In-App):** Öffnen Sie die **CampCore-App**, navigieren Sie zu Ihren Profileinstellungen und wählen Sie den Button **„Konto löschen“**. Die Löschung wird sofort verarbeitet.
+* **Option B (Über das Web - ohne App-Zugriff):** Falls Sie die App bereits deinstalliert haben oder keinen Zugriff mehr darauf besitzen, können Sie die Löschung formlos per E-Mail anfordern. Senden Sie dazu eine E-Mail mit dem Betreff **„Konto löschen – CampCore“** und der Angabe Ihrer registrierten E-Mail-Adresse an:
+  📧 **CampCore.Support@gmail.com**
+
+### 2. Welche Daten werden gelöscht?
+Sobald Sie die Löschung anfordern, werden folgende Daten **vollständig, unwiderruflich und innerhalb von maximal 14 Tagen** von den Base44-Servern gelöscht:
+* Ihre **Kontodaten** (Name, E-Mail-Adresse, gehashtes Passwort, Google-ID)
+* Ihre **Profileinstellungen** und In-App-Berechtigungen
+* Ihre **In-App-Benachrichtigungen** und Benachrichtigungs-Tokens
+* Alle von Ihnen erstellten **Krankmeldungen (SickReports)** (sofern diese nicht bereits gelöscht wurden)
+
+### 3. Welche Daten werden vorübergehend aufbewahrt?
+* **Lagerbezogene Gemeinschaftsdaten:** Beiträge im internen Chat, zugewiesene Aufgaben (Todos) oder von Ihnen hochgeladene Fotos/Dateien verbleiben im Sinne der Lagerorganisation maximal **14 Tage nach dem offiziellen Ende des jeweiligen Lagers** auf dem Server, um den Ablauf für die restliche Gruppe nicht zu stören. Danach werden sie ebenfalls automatisch und unwiderruflich gelöscht.
+* **Gesetzliche Aufbewahrungspflichten:** Es bestehen keine gesetzlichen oder steuerlichen Aufbewahrungspflichten für die App-Nutzungsdaten.
+Warum dieser Code? Das <div id="kontoloeschung"></div> 
 Diese Datenschutzerklärung erfüllt die Richtlinien der App-Stores für Veröffentlichungen:
 
 Gesundheitsdaten: Diese Datenschutzerklärung deklariert die Erfassung von gesundheitsbezogenen Daten (Krankmeldungen) transparent in einem separaten Abschnitt (Abschnitt 3.C) und beschreibt das strenge Einwilligungsverfahren, enge Löschfristen und die Datenminimierung (nur Vorname).
