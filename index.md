@@ -40,20 +40,12 @@ Rolle (z. B. admin, leiter, is_lagerleitung, is_vorstand): Zur Festlegung von In
 Benachrichtigungseinstellungen & App-Zustand: Speicherung von Einstellungen wie seen_tutorials, tutorials_role oder last_seen_info zur personalisierten App-Führung.
 Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung) bzw. Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer fehlerfreien und optimierten App-Bedienung).
 
-C. ⚠️ Gesundheitsbezogene Daten (Krankmeldungen - Besonders schützenswert nach Art. 9 DSGVO)
-In der App können Krankmeldungen (SickReport) erfasst werden, um den Betreuungs- und Pflegeablauf während eines Ferienlagers zu koordinieren. Da es sich hierbei um sensible Gesundheitsdaten handelt, gelten verschärfte Schutzmaßnahmen:
-
-Verarbeitete Daten: Vorname der kranken Person (es werden bewusst keine Nachnamen für Krankmeldungen erfasst), Symptombeschreibung, zuständige Betreuungsperson, voraussichtliche Genesung sowie der Status (krank/genesen) (base44/entities/SickReport.jsonc).
-Zweck: Koordination der medizinischen Erstversorgung, Betreuung und organisatorische Planung während des Lagers.
-Rechtsgrundlage & Einwilligung: Die Verarbeitung erfolgt auf Grundlage Ihrer ausdrücklichen Einwilligung gemäß Art. 9 Abs. 2 lit. a DSGVO. Vor dem Absenden einer Krankmeldung muss der meldende Nutzer über ein aktives Kontrollkästchen (Opt-In / Checkbox) die Einwilligung zur Verarbeitung dieser Daten erteilen.
-Widerrufsrecht: Sie haben das Recht, diese Einwilligung jederzeit mit Wirkung für die Zukunft zu widerrufen. Wenden Sie sich hierzu bitte an die oben genannten Kontaktdaten des Verantwortlichen. Nach Widerruf werden die Daten unverzüglich gelöscht.
-Datensparsamkeit & Löschung: Zur Minderung des Risikos werden Krankmeldungen rein unter Verwendung des Vornamens verarbeitet. Diese Daten werden schnellstmöglich, spätestens jedoch mit dem offiziellen Ende des jeweiligen Lagers, vollständig und unwiderruflich gelöscht.
-D. Nutzergenerierte Inhalte (In-App-Daten zur Organisation)
+C. Nutzergenerierte Inhalte (In-App-Daten zur Organisation)
 Zur Erfüllung der App-Funktionen können Nutzer folgende Daten eingeben und verarbeiten:
 
 Aufgaben & Zuständigkeiten (TodoItem / TaskGroup): Aufgabentitel, Beschreibungen, Fälligkeiten, Erinnerungs-Intervalle sowie zugewiesene Personen/Gruppen-IDs.
 Anwesenheit & Planung (Absence & Appointment): Name der abwesenden Person, Abwesenheitsgrund, Abwesenheitszeitraum sowie Zusagen/Absagen zu Terminen.
-Kommunikation (ChatMessage & Broadcast): Nachrichteninhalte und Autor-Name im internen Chat sowie Broadcast-Popup-Meldungen des Vorstands/der Lagerleitung am App-Start.
+Kommunikation (ChatMessage & Broadcast): Nachrichtentinhalte und Autor-Name im internen Chat sowie Broadcast-Popup-Meldungen des Vorstands/der Lagerleitung am App-Start.
 Fotos & Videos (Photo): Hochgeladene Mediendateien, Name des Uploaders sowie das Aufnahmedatum (wird zur chronologischen Sortierung automatisch aus den EXIF-Metadaten der Bilddatei ausgelesen).
 Dateien (SharedFile): Hochgeladene Dokumente und Name des Uploaders.
 Beschaffungswünsche (ProcurementRequest / Wish): Name des Antragstellers, Begründung, geschätzte Kosten und die getroffene Entscheidung inklusive Entscheider-Name zur Budgetverwaltung.
@@ -95,12 +87,10 @@ Wir halten uns an die Grundsätze der Datenvermeidung und Datensparsamkeit. Ihre
 
 Kontodaten: Werden dauerhaft gespeichert, bis Sie Ihr Benutzerkonto aktiv löschen (Base44-Verwaltung).
 Campbezogene, nicht-anonymisierte Daten (z. B. Todos, Abwesenheiten, Chats, hochgeladene Dateien/Fotos, In-App-Notifications): Werden automatisch 14 Tage nach dem offiziellen Ende des jeweiligen Lagers vollständig und unwiderruflich gelöscht.
-Gesundheitsbezogene Krankmeldungen (SickReport): Werden rein mit Vornamen auf Basis einer Einwilligung erfasst und schnellstmöglich, spätestens jedoch direkt zum Ende des Lagers, gelöscht. Bei einem Widerruf der Einwilligung erfolgt die Löschung unverzüglich.
 Lokale Cache-Daten auf Ihrem Gerät: Verbleiben im lokalen Speicher (localStorage), bis Sie den App-Cache über Ihre Geräteeinstellungen leeren oder die App deinstallieren.
 7. Besondere Anforderungen von Google Play und Apple App Store
 Diese Datenschutzerklärung erfüllt die Richtlinien der App-Stores für Veröffentlichungen:
 
-Gesundheitsdaten: Diese Datenschutzerklärung deklariert die Erfassung von gesundheitsbezogenen Daten (Krankmeldungen) transparent in einem separaten Abschnitt (Abschnitt 3.C) und beschreibt das strenge Einwilligungsverfahren, enge Löschfristen und die Datenminimierung (nur Vorname).
 Kontolöschung: Sie haben jederzeit das Recht und die Möglichkeit, die Löschung Ihres Kontos direkt in der App zu veranlassen (gemäß den Richtlinien von Apple und Google zur In-App-Kontolöschung).
 Zugriff auf Medien (Fotos/Dateien): Die App greift auf den Gerätespeicher zu, um Ihnen den Upload von Fotos und Dokumenten zu ermöglichen. Diese Daten werden ausschließlich für den von Ihnen gewählten Zweck (z. B. In-App-Galerie oder Dateifreigabe) verarbeitet.
 8. Anleitung zur Kontolöschung und Datenlöschungsanfragen (Data Deletion Request)
@@ -117,7 +107,6 @@ Sobald Sie die Löschung anfordern, werden folgende Daten vollständig, unwiderr
 Ihre Kontodaten (Name, E-Mail-Adresse, gehashtes Passwort, Google-ID)
 Ihre Profileinstellungen und In-App-Berechtigungen
 Ihre In-App-Benachrichtigungen und Benachrichtigungs-Tokens
-Alle von Ihnen erstellten Krankmeldungen (SickReports) (sofern diese nicht bereits gelöscht wurden)
 3. Welche Daten werden vorübergehend aufbewahrt?
 Lagerbezogene Gemeinschaftsdaten: Beiträge im internen Chat, zugewiesene Aufgaben (Todos) oder von Ihnen hochgeladene Fotos/Dateien verbleiben im Sinne der Lagerorganisation maximal 14 Tage nach dem offiziellen Ende des jeweiligen Lagers auf dem Server, um den Ablauf für die restliche Gruppe nicht zu stören. Danach werden sie ebenfalls automatisch und unwiderruflich gelöscht.
 Gesetzliche Aufbewahrungspflichten: Es bestehen keine gesetzlichen oder steuerlichen Aufbewahrungspflichten für die App-Nutzungsdaten.
@@ -130,6 +119,6 @@ Recht auf Löschung („Recht auf Vergessenwerden“ - Art. 17 DSGVO): Sie könn
 Recht auf Einschränkung der Verarbeitung (Art. 18 DSGVO): Sie können unter bestimmten Voraussetzungen die Einschränkung der Datenverarbeitung verlangen.
 Recht auf Datenübertragbarkeit (Art. 20 DSGVO): Sie haben das Recht, Ihre Daten in einem strukturierten, gängigen und maschinenlesbaren Format zu erhalten.
 Recht auf Widerspruch (Art. 21 DSGVO): Sie können der Verarbeitung Ihrer Daten, die auf Grundlage eines berechtigten Interesses (Art. 6 Abs. 1 lit. f DSGVO) erfolgt, jederzeit widersprechen.
-Recht auf Widerruf von Einwilligungen (Art. 7 Abs. 3 DSGVO): Einmal erteilte Einwilligungen (z. B. für den Google-Login oder die Krankmeldungen) können Sie jederzeit mit Wirkung für die Zukunft widerrufen.
+Recht auf Widerruf von Einwilligungen (Art. 7 Abs. 3 DSGVO): Einmal erteilte Einwilligungen (z. B. für den Google-Login) können Sie jederzeit mit Wirkung für die Zukunft widerrufen.
 Beschwerderecht bei einer Aufsichtsbehörde (Art. 77 DSGVO): Sie haben das Recht, sich bei einer Datenschutz-Aufsichtsbehörde über die Verarbeitung Ihrer personenbezogenen Daten durch uns zu beschweren.
 Stand dieser Datenschutzerklärung: August 2026
